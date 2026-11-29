@@ -1,0 +1,28 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -33 -16 -41 -16
+LINE Normal -37 -12 -37 -21
+LINE Normal -34 17 -41 17
+LINE Normal 44 -15 36 -15
+LINE Normal 40 -10 40 -19
+LINE Normal 44 17 36 17
+RECTANGLE Normal 49 32 -49 -32
+TEXT -33 0 Left 1 DO_VC_OTA
+SYMATTR Prefix X
+SYMATTR Value DO_VC_OTA
+SYMATTR SpiceLine params: gm0=1m alpha=1m
+PIN -48 -16 NONE 8
+PINATTR PinName INP
+PINATTR SpiceOrder 1
+PIN -48 16 NONE 8
+PINATTR PinName INN
+PINATTR SpiceOrder 2
+PIN 48 -16 NONE 8
+PINATTR PinName OUTP
+PINATTR SpiceOrder 3
+PIN 48 16 NONE 8
+PINATTR PinName OUTN
+PINATTR SpiceOrder 4
+PIN 0 -32 NONE 8
+PINATTR PinName VB
+PINATTR SpiceOrder 5
