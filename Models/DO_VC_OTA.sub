@@ -1,0 +1,4 @@
+.SUBCKT DO_VC_OTA INP INN OUTP OUTN VB PARAMS: gm0=1m alpha=1m
+BOP 0 OUTP I={(gm0+alpha*V(VB))*(V(INP)-V(INN))}
+BON OUTN 0 I={(gm0+alpha*V(VB))*(V(INP)-V(INN))}
+.ENDS DO_VC_OTA
